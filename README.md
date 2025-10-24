@@ -1,0 +1,11 @@
+# Love v12 (Compact, Final)
+- Vite + React (plugin-react included)
+- Lockscreen keypad (PIN 250825) + clue easter egg
+- Home/Hero page with slideshow
+- Horizontal slideshow pages: Our Story / Gallery / Music / Anniversary
+- Our Story modal on click
+- Gallery center-focus loop (contain, no crop)
+- Anniversary long-press hearts → message + flower rain (on top of text)
+- Autoplay music after unlock + Play/Pause pink FAB
+- All images fitted (contain)
+- To run: npm i && npm run dev
